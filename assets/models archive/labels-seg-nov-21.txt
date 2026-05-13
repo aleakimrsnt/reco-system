@@ -1,0 +1,4 @@
+metal-cans
+pet-bottle-base
+pet-bottle-cap
+pet-bottle-neck

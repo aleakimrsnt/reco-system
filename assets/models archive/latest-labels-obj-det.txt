@@ -1,0 +1,9 @@
+cds
+used-boxes
+metal-cans
+pet-bottles
+plastic-and-paper-cups
+plastic-bags
+plastic-fork
+plastic-jar
+plastic-spoon

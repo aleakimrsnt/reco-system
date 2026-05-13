@@ -1,0 +1,8 @@
+CDs
+metal-cans
+bottle-base
+bottle-cap
+bottle-neck
+plastic-cultery-handle
+plastic-fork-tines
+plastic-spoon-bowl

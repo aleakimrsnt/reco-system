@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297350386204",
+    "project_id": "reco-system-83654",
+    "storage_bucket": "reco-system-83654.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297350386204:android:5b155144809311534bc5d9",
+        "android_client_info": {
+          "package_name": "com.recosystem.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE9oymeEyskwTOV1jOMVO8dC-wcFdvmNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

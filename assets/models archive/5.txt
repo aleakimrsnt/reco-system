@@ -1,0 +1,4 @@
+egg-tray
+glass-bottles
+paper-plates
+tissue-core

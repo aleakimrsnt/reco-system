@@ -1,0 +1,16 @@
+CDs
+egg-tray
+glass-bottles
+metal-cans
+paper-plates
+pet-bottles
+plastic-and-paper-cups
+plastic-bags
+plastic-fork
+plastic-jar
+plastic-spoon
+plastic-straws
+tissue-core
+torn-papers
+used-boxes
+whole-papers

@@ -20,7 +20,7 @@
 
 ## About
 
-Reco-System allows users to capture or upload images of waste materials and identify recyclable items using trained object detection models. It helps improve waste segregation by guiding users on different ways to upcycle recyclable materials, while also providing a platform to share and sell their creations.
+RECO-System allows users to capture or upload images of waste materials and identify recyclable items using trained object detection models. It helps improve waste segregation by guiding users on different ways to upcycle recyclable materials, while also providing a platform to share and sell their creations.
 
 ---
 

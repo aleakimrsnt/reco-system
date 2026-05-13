@@ -88,9 +88,9 @@ flutter run
 
 1. Open the app and sign in or create an account
 2. Capture or upload an image of a waste material
-3. The app detects and classifies the material as recyclable or non-recyclable
-4. View upcycling recommendations for recyclable items
-5. Share or sell your creations on the community platform
+3. The app detects and classifies the material as recyclable or non-recyclable, then proceeds to the segmentation of the image.
+5. View upcycling recommendations for recyclable items
+6. Share or sell your creations on the community platform
 
 ---
 

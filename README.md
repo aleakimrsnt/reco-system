@@ -1,6 +1,6 @@
 # reco_system
 
-> An image-processing mobile application for detecting recyclable materials and providing recycling recommendations.
+> An image-processing mobile application for detecting recyclable materials and providing upcycling project recommendations.
 
 ---
 
